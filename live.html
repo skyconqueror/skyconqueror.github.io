@@ -40,7 +40,10 @@ meta: live gigs loud playing concerts in concert
         {% endif %}
     </div>
     <div class="columns small-4 medium-4 large-4">
-        <h4><img src="{{ gig.image | replace: ':SITE_URL:', site.url }}"/></h4>
+        {% if gig.image %}
+        {% if forloop.first %}{% assign img_loading = "eager" %}{% else %}{% assign img_loading = "lazy" %}{% endif %}
+        <h4>{% include responsive_image.html src=gig.image role="gig-flyer" alt=gig.title loading=img_loading %}</h4>
+        {% endif %}
     </div>
 </div>
 {% endfor %}

@@ -9,8 +9,9 @@
         <h2><a href="{{ page.url }}">{{ page.title }}</a></h2>
     </div>
     <div class="columns small-4 medium-4 large-4">
-        <img style="float: left; padding-right: 1em; padding-bottom: 1em;"
-             src="{{ page.image | replace: ':SITE_URL:', site.url }}"/>
+        {% if page.image %}
+        {% include responsive_image.html src=page.image role="gig-flyer" alt=page.title loading="lazy" style="float: left; padding-right: 1em; padding-bottom: 1em;" %}
+        {% endif %}
     </div>
     <div class="columns small-8 medium-8 large-8">
         {{ page.content }}

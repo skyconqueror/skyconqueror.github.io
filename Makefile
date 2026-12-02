@@ -6,3 +6,9 @@ linkcheck:
 	linkcheck :4000
 print-dead-images:
 	./hack/print-dead-images.sh
+images:
+	ruby hack/generate_images.rb
+check-images:
+	ruby hack/generate_images.rb --check
+test-images:
+	ruby hack/test_generate_images.rb

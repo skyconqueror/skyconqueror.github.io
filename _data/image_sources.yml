@@ -1,0 +1,90 @@
+recipe_version: 1
+quality: 82
+roles:
+  gig-flyer:
+    ceiling: 303.33
+    ladder: [160, 320, 480, 640]
+    sizes: "calc(min(100vw, 62.5rem) / 3 - 1.875rem)"
+  photo:
+    ceiling: 610
+    ladder: [320, 480, 640, 960, 1280]
+    sizes: "(min-width: 64.0625em) calc(62.5rem * 5 / 12 - 1.875rem), (min-width: 40.0625em) calc(min(50vw, 31.25rem) - 1.875rem), calc(100vw - 1.875rem)"
+  shop-cover:
+    ceiling: 610
+    ladder: [320, 480, 640, 960, 1280]
+    sizes: "(min-width: 40.0625em) calc(min(100vw, 62.5rem) / 3 - 1.875rem), calc(100vw - 1.875rem)"
+  full-width:
+    ceiling: 970
+    ladder: [320, 640, 1000, 1500, 2000]
+    sizes: "calc(min(100vw, 62.5rem) - 1.875rem)"
+  banner:
+    passthrough: true
+  background:
+    native_only: true
+sources:
+  /img/artist-1200x1200.png:
+    roles: [photo]
+  /img/background-decoration.png:
+    roles: [background]
+  /img/banners/20_years_united_metalheads.jpg:
+    roles: [gig-flyer]
+  /img/banners/banner-sputnik-v2.jpg:
+    roles: [gig-flyer]
+  /img/banners/banner-skyconqueror.png:
+    roles: [banner]
+  /img/banners/whats_metal_2016.jpg:
+    roles: [gig-flyer]
+  /img/covers/skyconqueror-relics-of-the-dark-forge.png:
+    roles: [full-width]
+  /img/covers/the-black-raven-cover.jpg:
+    roles: [shop-cover]
+  /img/covers/under-the-pentagram-cover.jpg:
+    roles: [shop-cover]
+  /img/flyers/15-years-metalheads.png:
+    roles: [gig-flyer]
+  /img/flyers/1998-flyer-silmarillion.jpg:
+    roles: [gig-flyer]
+  /img/flyers/2000-summer-festival.png:
+    roles: [gig-flyer]
+  /img/flyers/2010-08-10-tribute.jpg:
+    roles: [gig-flyer]
+  /img/flyers/2010-10-rockcafe.jpg:
+    roles: [gig-flyer]
+  /img/flyers/2020-metal-mania-munich.png:
+    roles: [gig-flyer]
+  /img/flyers/2020-thrash-or-be-thrashed.jpg:
+    roles: [gig-flyer]
+  /img/flyers/back_in_town_2017.jpg:
+    roles: [gig-flyer]
+  /img/flyers/bergkamen_metalized_4_webflyer.jpg:
+    roles: [gig-flyer]
+  /img/flyers/conquering_muenster.jpg:
+    roles: [gig-flyer]
+  /img/flyers/conquering_the_outskirts.jpg:
+    roles: [gig-flyer]
+  /img/flyers/german-swordbrothers-festival-9.jpg:
+    roles: [gig-flyer]
+  /img/flyers/metal_im_woid_2016.jpg:
+    roles: [gig-flyer]
+  /img/flyers/metal_storm_over_muenster.jpg:
+    roles: [gig-flyer]
+  /img/flyers/muenster_metal_massaker_ii.jpg:
+    roles: [gig-flyer]
+  /img/flyers/nightfyre-release-gig-sputnikhalle-2019-05.jpg:
+    roles: [gig-flyer]
+  /img/flyers/nighttrain-massacre-4.jpeg:
+    roles: [gig-flyer]
+  /img/flyers/nocturnal-frost-vol-1.png:
+    roles: [gig-flyer]
+  /img/flyers/SKYCONQUEROR_30_Years_Poster_highres-complete.png:
+    roles: [gig-flyer, photo]
+  /img/flyers/spirit_of_metal_vii.jpg:
+    roles: [gig-flyer]
+  /img/flyers/tellerrock-2017.jpg:
+    roles: [gig-flyer]
+  /img/flyers/tellerrock-2023.jpg:
+    roles: [gig-flyer]
+  /img/flyers/tellerrock-flyer-2018.jpg:
+    roles: [gig-flyer]
+  /img/flyers/unholy_night_II.jpg:
+    roles: [gig-flyer]

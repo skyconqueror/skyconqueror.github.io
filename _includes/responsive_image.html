@@ -1,0 +1,40 @@
+{% assign key = include.src | replace: ':SITE_URL:', '' %}
+{% assign head = key | slice: 0, 1 %}
+{% if head != '/' %}{% assign key = key | prepend: '/' %}{% endif %}
+{% assign entry = site.data.generated_images.images[key] %}
+{% assign role_def = site.data.image_sources.roles[include.role] %}
+{% if entry and role_def and role_def.ladder and entry.roles contains include.role %}
+{% assign src_w = entry.source.width %}
+{% assign ladder = role_def.ladder %}
+{% assign candidates = '' | split: '' %}
+{% for w in ladder %}
+{% if w <= src_w %}{% assign candidates = candidates | push: w %}{% endif %}
+{% endfor %}
+{% if src_w < ladder.last %}
+{% unless candidates contains src_w %}{% assign candidates = candidates | push: src_w %}{% endunless %}
+{% endif %}
+{% assign srcset = '' | split: '' %}
+{% for v in entry.variants %}
+{% if candidates contains v.width %}
+{% assign pair = v.url | append: ' ' | append: v.width | append: 'w' %}
+{% assign srcset = srcset | push: pair %}
+{% endif %}
+{% endfor %}
+{% assign ceiling = role_def.ceiling %}
+{% assign src_width = 0 %}
+{% for w in candidates %}
+{% if w >= ceiling %}
+{% if src_width == 0 or w < src_width %}{% assign src_width = w %}{% endif %}
+{% endif %}
+{% endfor %}
+{% if src_width == 0 %}{% assign src_width = candidates.last %}{% endif %}
+{% assign src_url = '' %}
+{% for v in entry.variants %}
+{% if v.width == src_width %}{% assign src_url = v.url %}{% endif %}
+{% endfor %}
+{% assign loading = include.loading | default: 'eager' %}
+{% capture img %}<img src="{{ src_url }}" srcset="{{ srcset | join: ', ' }}" sizes="{{ role_def.sizes }}" width="{{ entry.source.width }}" height="{{ entry.source.height }}" alt="{{ include.alt }}" loading="{{ loading }}" decoding="async"{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.style %} style="{{ include.style }}"{% endif %} />{% endcapture %}
+{% if include.link %}<a href="{{ include.link }}">{{ img }}</a>{% else %}{{ img }}{% endif %}
+{% else %}
+<!-- responsive_image:missing-manifest-entry src={{ key }} role={{ include.role }} -->
+{% endif %}
