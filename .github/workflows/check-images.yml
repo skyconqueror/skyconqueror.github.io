@@ -1,0 +1,30 @@
+name: check-images
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.1.2"
+          bundler-cache: true
+      - name: Install ImageMagick
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
+      - name: Verify ImageMagick WebP encoder support
+        run: ruby -e 'require_relative "hack/generate_images"; ImageGen.assert_webp_support!; puts ImageGen.encoder_info'
+      - name: Run generator and rendering tests
+        run: ruby hack/test_generate_images.rb
+      - name: Check generated images are fresh and complete
+        run: ruby hack/generate_images.rb --check
+      - name: Build site
+        run: bundle exec jekyll build
+      - name: Validate rendered image markup
+        run: ruby hack/generate_images.rb --check-rendered _site

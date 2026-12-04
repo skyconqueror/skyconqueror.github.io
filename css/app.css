@@ -3,7 +3,7 @@
 
 body {
     background-color:#000000;
-    background-image: url("{{ site.url }}/img/background-decoration.png");
+    background-image: url("{{ site.data.generated_images.images['/img/background-decoration.png'].variants.first.url }}");
     background-repeat: repeat-y;
     background-position: center 45px;
     background-attachment: scroll;

@@ -1,0 +1,1423 @@
+{
+  "meta": {
+    "generator": "hack/generate_images.rb",
+    "recipe_version": 1,
+    "quality": 82,
+    "encoder": "Version: ImageMagick 7.1.2-36 Q16-HDRI x86_64 25140 https://imagemagick.org",
+    "generated_at": "2026-12-02T21:59:13Z"
+  },
+  "images": {
+    "/img/artist-1200x1200.png": {
+      "source": {
+        "path": "/img/artist-1200x1200.png",
+        "width": 1200,
+        "height": 1200,
+        "sha256": "2cd186dd70f8403a8f68f416511c758e2c6434fab2c5a32de745ab3ee1cfa9c2",
+        "bytes": 2791615,
+        "aspect_ratio": "1:1"
+      },
+      "roles": [
+        "photo"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 320,
+          "height": 320,
+          "url": "/img/generated/artist-1200x1200-bbd90a88e801b1d2-320w.webp",
+          "sha256": "7364ae0cf2a0f373779372f0dfd2d2e94f9e0b93229d45512264107ee9d83450",
+          "bytes": 25044
+        },
+        {
+          "width": 480,
+          "height": 480,
+          "url": "/img/generated/artist-1200x1200-bbd90a88e801b1d2-480w.webp",
+          "sha256": "0002739d24b6cbd76dd097ceb335315e55607f2b74635f24348b424c9bbd327b",
+          "bytes": 52404
+        },
+        {
+          "width": 640,
+          "height": 640,
+          "url": "/img/generated/artist-1200x1200-bbd90a88e801b1d2-640w.webp",
+          "sha256": "6911bb28f27f0d04909aa92a9bda9d9c5ed75804194c48448f0f4765c53df5a6",
+          "bytes": 86232
+        },
+        {
+          "width": 960,
+          "height": 960,
+          "url": "/img/generated/artist-1200x1200-bbd90a88e801b1d2-960w.webp",
+          "sha256": "b29c7243c22d13ec9ae8f1486c7fc8a9b3b36064aac35e150b7d27d298591e2d",
+          "bytes": 157472
+        },
+        {
+          "width": 1200,
+          "height": 1200,
+          "url": "/img/generated/artist-1200x1200-bbd90a88e801b1d2-1200w.webp",
+          "sha256": "4e04bfc50fb816cdc5786682d1a1476fe63ab475f238e943338f33f2fa391d3d",
+          "bytes": 250284
+        }
+      ]
+    },
+    "/img/background-decoration.png": {
+      "source": {
+        "path": "/img/background-decoration.png",
+        "width": 1280,
+        "height": 1440,
+        "sha256": "b67611b35bcddd45c47b9c2dbb056e70e023fc99408f507407f3c5861163c965",
+        "bytes": 289736,
+        "aspect_ratio": "8:9"
+      },
+      "roles": [
+        "background"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 1280,
+          "height": 1440,
+          "url": "/img/generated/background-decoration-f11e37cd5066a835-1280w.webp",
+          "sha256": "1736cdc799ab2d5473f052d9f28b5586743d30033c2f7bf0776236f000f586d6",
+          "bytes": 101562
+        }
+      ]
+    },
+    "/img/banners/20_years_united_metalheads.jpg": {
+      "source": {
+        "path": "/img/banners/20_years_united_metalheads.jpg",
+        "width": 1487,
+        "height": 703,
+        "sha256": "82100c174c724425119d9a37b05b4290868b2cd3298e3746d2ba3e4fdffffe26",
+        "bytes": 207240,
+        "aspect_ratio": "1487:703"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 76,
+          "url": "/img/generated/20_years_united_metalheads-2993e153ac879195-160w.webp",
+          "sha256": "3cf38e8fc0774713906c79f1754d37ae256ca7647939c62e7a1b915c4a8ceb9f",
+          "bytes": 4830
+        },
+        {
+          "width": 320,
+          "height": 151,
+          "url": "/img/generated/20_years_united_metalheads-2993e153ac879195-320w.webp",
+          "sha256": "40053699b59e1d247f6e17337a3b0056173ad95e87c7bf59ff68a956b25721bf",
+          "bytes": 15734
+        },
+        {
+          "width": 480,
+          "height": 227,
+          "url": "/img/generated/20_years_united_metalheads-2993e153ac879195-480w.webp",
+          "sha256": "091da4ea1c9d98cf5fae5c1be41bcf798b437d06966250686443b7db986be0ca",
+          "bytes": 29554
+        },
+        {
+          "width": 640,
+          "height": 303,
+          "url": "/img/generated/20_years_united_metalheads-2993e153ac879195-640w.webp",
+          "sha256": "4141630330e62b01856dfc3ce8ca275bb52cfebecc07d7880ca18249dcb92202",
+          "bytes": 44436
+        }
+      ]
+    },
+    "/img/banners/banner-skyconqueror.png": {
+      "source": {
+        "path": "/img/banners/banner-skyconqueror.png",
+        "width": 975,
+        "height": 180,
+        "sha256": "fe2e0dd1b14869050e938ab42d1fbd9362b9d7d614038ce765fcb5b4a4e649f9",
+        "bytes": 17879,
+        "aspect_ratio": "65:12"
+      },
+      "roles": [
+        "banner"
+      ],
+      "recipe_version": 1,
+      "variants": [
+
+      ]
+    },
+    "/img/banners/banner-sputnik-v2.jpg": {
+      "source": {
+        "path": "/img/banners/banner-sputnik-v2.jpg",
+        "width": 1280,
+        "height": 628,
+        "sha256": "b24f486abb689580b522067f343517640e65ed78052c8de6de60623baf67245f",
+        "bytes": 872548,
+        "aspect_ratio": "320:157"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 79,
+          "url": "/img/generated/banner-sputnik-v2-bcf9e0e65e917d6e-160w.webp",
+          "sha256": "9a068970dfe9355a01e581c57e05e2c2c023470bc5705b6bac03bca13c72aec9",
+          "bytes": 4500
+        },
+        {
+          "width": 320,
+          "height": 157,
+          "url": "/img/generated/banner-sputnik-v2-bcf9e0e65e917d6e-320w.webp",
+          "sha256": "63882024e7143a537c83ae0f73c95bdaf3c30036aef6a3704b87353d5e68124b",
+          "bytes": 16586
+        },
+        {
+          "width": 480,
+          "height": 236,
+          "url": "/img/generated/banner-sputnik-v2-bcf9e0e65e917d6e-480w.webp",
+          "sha256": "329c1b10e357e21f0bd439eedac300874b1aa51f044c2a53f919da7f70b08bf3",
+          "bytes": 34486
+        },
+        {
+          "width": 640,
+          "height": 314,
+          "url": "/img/generated/banner-sputnik-v2-bcf9e0e65e917d6e-640w.webp",
+          "sha256": "f496993a6ad14395cbfa73d12a7ce931e801f993a46eb8bd00ac3b24307c1cc6",
+          "bytes": 56238
+        }
+      ]
+    },
+    "/img/banners/whats_metal_2016.jpg": {
+      "source": {
+        "path": "/img/banners/whats_metal_2016.jpg",
+        "width": 849,
+        "height": 287,
+        "sha256": "7fd80d5662b0361ca3e464fff05497859f74d33f4fc9bf852fdfd5bc75e30c2d",
+        "bytes": 45002,
+        "aspect_ratio": "849:287"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 54,
+          "url": "/img/generated/whats_metal_2016-353a97b412371192-160w.webp",
+          "sha256": "42519710c1b23168639397993a6127fd7864f88c3e82d60834dbf24f06f07e25",
+          "bytes": 3504
+        },
+        {
+          "width": 320,
+          "height": 108,
+          "url": "/img/generated/whats_metal_2016-353a97b412371192-320w.webp",
+          "sha256": "ccbf2c5f0292823ef7de76dd68e670704eb97f66490bfe90c4800e8acb7dc91a",
+          "bytes": 10352
+        },
+        {
+          "width": 480,
+          "height": 162,
+          "url": "/img/generated/whats_metal_2016-353a97b412371192-480w.webp",
+          "sha256": "39854bfa9b419d494908237131092752a824604b62003b6409aa7ffef32df8ad",
+          "bytes": 18516
+        },
+        {
+          "width": 640,
+          "height": 216,
+          "url": "/img/generated/whats_metal_2016-353a97b412371192-640w.webp",
+          "sha256": "1363d1b1c7314527fbab2a9c86f92c8e82ad30e1ccad437dcb27394d242ac2d6",
+          "bytes": 27704
+        }
+      ]
+    },
+    "/img/covers/skyconqueror-relics-of-the-dark-forge.png": {
+      "source": {
+        "path": "/img/covers/skyconqueror-relics-of-the-dark-forge.png",
+        "width": 1400,
+        "height": 1400,
+        "sha256": "6f2ced3f3129803dba6adcc532c01fc56faf400c8b4d423e8dd6955727381db8",
+        "bytes": 3366921,
+        "aspect_ratio": "1:1"
+      },
+      "roles": [
+        "full-width"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 320,
+          "height": 320,
+          "url": "/img/generated/skyconqueror-relics-of-the-dark-forge-afb17b35980c331f-320w.webp",
+          "sha256": "d20e5e7f6418a385657607dae87637f414c4d6bf0925fa93c04c1939d7dbc123",
+          "bytes": 26958
+        },
+        {
+          "width": 640,
+          "height": 640,
+          "url": "/img/generated/skyconqueror-relics-of-the-dark-forge-afb17b35980c331f-640w.webp",
+          "sha256": "ec9b5fd928e767efc06699e81c33b7d91e7c5bb8d5ae37f598642f19bca3caff",
+          "bytes": 97578
+        },
+        {
+          "width": 1000,
+          "height": 1000,
+          "url": "/img/generated/skyconqueror-relics-of-the-dark-forge-afb17b35980c331f-1000w.webp",
+          "sha256": "c9108e69e39b022ccb56315f61291e9752311d7b3097c3c4224998ecc6ef0c7b",
+          "bytes": 208836
+        },
+        {
+          "width": 1400,
+          "height": 1400,
+          "url": "/img/generated/skyconqueror-relics-of-the-dark-forge-afb17b35980c331f-1400w.webp",
+          "sha256": "c50f7a775d3a6928c504f4fcaa737d7dd735f2bb8b574956a0407cf9122bd902",
+          "bytes": 323178
+        }
+      ]
+    },
+    "/img/covers/the-black-raven-cover.jpg": {
+      "source": {
+        "path": "/img/covers/the-black-raven-cover.jpg",
+        "width": 1200,
+        "height": 1200,
+        "sha256": "31e00d19591c24a1cc017465bfb04428666bae3d780d7bbe944c123d62dfd94f",
+        "bytes": 362746,
+        "aspect_ratio": "1:1"
+      },
+      "roles": [
+        "shop-cover"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 320,
+          "height": 320,
+          "url": "/img/generated/the-black-raven-cover-10eef4dfc60ebc73-320w.webp",
+          "sha256": "5de4dcd7be0429765dff33b58c6edd0f6a4aea1fe94ef8cc545fb9f174c8476e",
+          "bytes": 22462
+        },
+        {
+          "width": 480,
+          "height": 480,
+          "url": "/img/generated/the-black-raven-cover-10eef4dfc60ebc73-480w.webp",
+          "sha256": "416101741bb0f03831d0b8430e513acc7363c31fb3f5a0dc56c547a014017ec8",
+          "bytes": 44270
+        },
+        {
+          "width": 640,
+          "height": 640,
+          "url": "/img/generated/the-black-raven-cover-10eef4dfc60ebc73-640w.webp",
+          "sha256": "28708be7c783b393c9261c5df85d9ca3b7688f3b22ce04282f79e2964b8a861d",
+          "bytes": 70682
+        },
+        {
+          "width": 960,
+          "height": 960,
+          "url": "/img/generated/the-black-raven-cover-10eef4dfc60ebc73-960w.webp",
+          "sha256": "f5c78d04256f7ecf0e1facbb04c7d9d0a3e54504cbb3201c025f00540c88ad97",
+          "bytes": 124390
+        },
+        {
+          "width": 1200,
+          "height": 1200,
+          "url": "/img/generated/the-black-raven-cover-10eef4dfc60ebc73-1200w.webp",
+          "sha256": "c18c5fe5ff4fa2359af85070e20280762fa918ba4be130074b169e1564db1f3c",
+          "bytes": 169012
+        }
+      ]
+    },
+    "/img/covers/under-the-pentagram-cover.jpg": {
+      "source": {
+        "path": "/img/covers/under-the-pentagram-cover.jpg",
+        "width": 804,
+        "height": 778,
+        "sha256": "e9ee291e1f8b4256762d54f2cc9f7a4737c35c52b7290391364b0e34b2a6b156",
+        "bytes": 94869,
+        "aspect_ratio": "402:389"
+      },
+      "roles": [
+        "shop-cover"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 320,
+          "height": 310,
+          "url": "/img/generated/under-the-pentagram-cover-59d0679ab050a9a7-320w.webp",
+          "sha256": "6f2b14f96f8cca3a9123f50290d5d3e365e7b9d691e866ea826eef917b083f7a",
+          "bytes": 11972
+        },
+        {
+          "width": 480,
+          "height": 464,
+          "url": "/img/generated/under-the-pentagram-cover-59d0679ab050a9a7-480w.webp",
+          "sha256": "6b53e08f1ad05c11cfbb4d74dcfe0aff9e60d8d0d55adc199ad9ed80fe3d31e0",
+          "bytes": 23874
+        },
+        {
+          "width": 640,
+          "height": 619,
+          "url": "/img/generated/under-the-pentagram-cover-59d0679ab050a9a7-640w.webp",
+          "sha256": "b6813f1fd6f79719e2a6086313abb4a184e0b5aad83a13bafef2acbb3b502ef0",
+          "bytes": 37402
+        },
+        {
+          "width": 804,
+          "height": 778,
+          "url": "/img/generated/under-the-pentagram-cover-59d0679ab050a9a7-804w.webp",
+          "sha256": "b01c2b585374c0e75dee812b9476ceaf43a8597081f95d16d0bc1daf94d4f62d",
+          "bytes": 53952
+        }
+      ]
+    },
+    "/img/flyers/15-years-metalheads.png": {
+      "source": {
+        "path": "/img/flyers/15-years-metalheads.png",
+        "width": 1819,
+        "height": 1311,
+        "sha256": "3befaea81934733013e2610c8bd47275fb8525d53e10a2498558722bf56703c9",
+        "bytes": 2764974,
+        "aspect_ratio": "1819:1311"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 115,
+          "url": "/img/generated/15-years-metalheads-ee8fa090854c2c45-160w.webp",
+          "sha256": "8aad249ea29264fc37ad12ff6001577ff3be414530682b37cc02ff9a1b4c29d8",
+          "bytes": 5344
+        },
+        {
+          "width": 320,
+          "height": 231,
+          "url": "/img/generated/15-years-metalheads-ee8fa090854c2c45-320w.webp",
+          "sha256": "f20584c01ea105b605f4b490d0c9ff2a24d4daf45484ba48cfc0d969bda948ea",
+          "bytes": 18732
+        },
+        {
+          "width": 480,
+          "height": 346,
+          "url": "/img/generated/15-years-metalheads-ee8fa090854c2c45-480w.webp",
+          "sha256": "5a8ad9cb7bdf07bb11ebab6f1bc05976e54c43076b306c0539cd9001394b1e86",
+          "bytes": 37368
+        },
+        {
+          "width": 640,
+          "height": 461,
+          "url": "/img/generated/15-years-metalheads-ee8fa090854c2c45-640w.webp",
+          "sha256": "038f7bd64281dd02c21dc3d7cafde6427196d15519af248b2c86242f68c186ba",
+          "bytes": 59190
+        }
+      ]
+    },
+    "/img/flyers/1998-flyer-silmarillion.jpg": {
+      "source": {
+        "path": "/img/flyers/1998-flyer-silmarillion.jpg",
+        "width": 1063,
+        "height": 1497,
+        "sha256": "85c90b50ab5e9082abfbb98047c23b6608c0e72496ac4c44b2e072db866d5eef",
+        "bytes": 777951,
+        "aspect_ratio": "1063:1497"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 225,
+          "url": "/img/generated/1998-flyer-silmarillion-2c3a73cfd4d79c35-160w.webp",
+          "sha256": "b499867769c66900435b13be73a921164cb8cd39aeb557fdcc1ec8e59db32671",
+          "bytes": 10012
+        },
+        {
+          "width": 320,
+          "height": 451,
+          "url": "/img/generated/1998-flyer-silmarillion-2c3a73cfd4d79c35-320w.webp",
+          "sha256": "751cc03c41cfab78ff17b7d76c1dac59b34f2aed524a082469b83d33ee50f67f",
+          "bytes": 35648
+        },
+        {
+          "width": 480,
+          "height": 676,
+          "url": "/img/generated/1998-flyer-silmarillion-2c3a73cfd4d79c35-480w.webp",
+          "sha256": "f521ad83b1d6bd45f0569fd7c9fc1bafabc4c5ce83df384e6e9454541de62435",
+          "bytes": 71548
+        },
+        {
+          "width": 640,
+          "height": 901,
+          "url": "/img/generated/1998-flyer-silmarillion-2c3a73cfd4d79c35-640w.webp",
+          "sha256": "9c072622754714eea1e739f667ad405e3ebd983a6a6393fa89ae205483fa05b3",
+          "bytes": 116416
+        }
+      ]
+    },
+    "/img/flyers/2000-summer-festival.png": {
+      "source": {
+        "path": "/img/flyers/2000-summer-festival.png",
+        "width": 606,
+        "height": 864,
+        "sha256": "2823088aaef1cbc9431306b3deb3356813d3ae227192483ce617c374fa29a15a",
+        "bytes": 527312,
+        "aspect_ratio": "101:144"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 228,
+          "url": "/img/generated/2000-summer-festival-12916866d5bb15e8-160w.webp",
+          "sha256": "d56a8093945cad6aba604f8e9f9ae27108475bebcc63c23750bbc0b1a63e53a3",
+          "bytes": 11204
+        },
+        {
+          "width": 320,
+          "height": 456,
+          "url": "/img/generated/2000-summer-festival-12916866d5bb15e8-320w.webp",
+          "sha256": "8b0598c77e8d59939b508df854d4ecb2f8e0bdb90ab2536bd5fb66b56045fcbb",
+          "bytes": 30096
+        },
+        {
+          "width": 480,
+          "height": 684,
+          "url": "/img/generated/2000-summer-festival-12916866d5bb15e8-480w.webp",
+          "sha256": "0a75e5415beda86069a17f1adc0b3017502dc8d20d408f5ba3ab02cce33a5afc",
+          "bytes": 53154
+        },
+        {
+          "width": 606,
+          "height": 864,
+          "url": "/img/generated/2000-summer-festival-12916866d5bb15e8-606w.webp",
+          "sha256": "f89be32e179b7b46606316d044114e4871cc4bbdb339a20bba697a54a628726a",
+          "bytes": 78218
+        }
+      ]
+    },
+    "/img/flyers/2010-08-10-tribute.jpg": {
+      "source": {
+        "path": "/img/flyers/2010-08-10-tribute.jpg",
+        "width": 982,
+        "height": 1152,
+        "sha256": "7b451d43ed8669f69a79735987fb770a9d07de15aec7b1e7bf8a2181874e966a",
+        "bytes": 211580,
+        "aspect_ratio": "491:576"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 188,
+          "url": "/img/generated/2010-08-10-tribute-365db4c840b339c0-160w.webp",
+          "sha256": "7a4f74a807d38621368358989c16d0c166c6c224272a764513bdab19b55729ae",
+          "bytes": 8668
+        },
+        {
+          "width": 320,
+          "height": 375,
+          "url": "/img/generated/2010-08-10-tribute-365db4c840b339c0-320w.webp",
+          "sha256": "a2b52c034e3897ef974718c7f8605e048225914828df822f968623eb2af1c314",
+          "bytes": 26634
+        },
+        {
+          "width": 480,
+          "height": 563,
+          "url": "/img/generated/2010-08-10-tribute-365db4c840b339c0-480w.webp",
+          "sha256": "c0ed1fa70522917873581fc97adf56baa5ccfa374b9030a429c02f32014d2b27",
+          "bytes": 48398
+        },
+        {
+          "width": 640,
+          "height": 751,
+          "url": "/img/generated/2010-08-10-tribute-365db4c840b339c0-640w.webp",
+          "sha256": "bd9d2d6e644105732e131871c5e7747acb0742fc8505cb9635e2ea56ded97ee0",
+          "bytes": 72748
+        }
+      ]
+    },
+    "/img/flyers/2010-10-rockcafe.jpg": {
+      "source": {
+        "path": "/img/flyers/2010-10-rockcafe.jpg",
+        "width": 511,
+        "height": 665,
+        "sha256": "7696028fc5baf647e137bc4aecf59b28cf24c24d6b9abe093ef5f385679e2877",
+        "bytes": 98685,
+        "aspect_ratio": "73:95"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 208,
+          "url": "/img/generated/2010-10-rockcafe-8aa3c8002dee976f-160w.webp",
+          "sha256": "9ad295eac6cf77e70ca1816957e6ca673828f89aec55471cb7696ed9deb5b686",
+          "bytes": 7076
+        },
+        {
+          "width": 320,
+          "height": 416,
+          "url": "/img/generated/2010-10-rockcafe-8aa3c8002dee976f-320w.webp",
+          "sha256": "4d3cf1a7e18c062738ccf8646614b55722dbfea896faea39ad53c3c3ce0605fb",
+          "bytes": 20082
+        },
+        {
+          "width": 480,
+          "height": 625,
+          "url": "/img/generated/2010-10-rockcafe-8aa3c8002dee976f-480w.webp",
+          "sha256": "80d9245f208d88c3853303f63bcb1051508f5f14dbc028b3d3df5a4a24cf379c",
+          "bytes": 34968
+        },
+        {
+          "width": 511,
+          "height": 665,
+          "url": "/img/generated/2010-10-rockcafe-8aa3c8002dee976f-511w.webp",
+          "sha256": "c5007fbf1dd3d96639c954b8bf98cc036c45087bfa97c17ff6cc72065c351afa",
+          "bytes": 38986
+        }
+      ]
+    },
+    "/img/flyers/2020-metal-mania-munich.png": {
+      "source": {
+        "path": "/img/flyers/2020-metal-mania-munich.png",
+        "width": 1819,
+        "height": 1311,
+        "sha256": "1175c11d73146dcb8dbdb1470291948b2627f98f5f189270657544c1f7fc4dc5",
+        "bytes": 2516708,
+        "aspect_ratio": "1819:1311"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 115,
+          "url": "/img/generated/2020-metal-mania-munich-0aeafdb3dae6112f-160w.webp",
+          "sha256": "fbfa5e3b2840b7d2a403821414319467501728306a9fd8d002991a3052e91d6b",
+          "bytes": 4478
+        },
+        {
+          "width": 320,
+          "height": 231,
+          "url": "/img/generated/2020-metal-mania-munich-0aeafdb3dae6112f-320w.webp",
+          "sha256": "0dbe326020c6e23053124604e3ea9d505075c9dd2fd82f99294601154de6df54",
+          "bytes": 15718
+        },
+        {
+          "width": 480,
+          "height": 346,
+          "url": "/img/generated/2020-metal-mania-munich-0aeafdb3dae6112f-480w.webp",
+          "sha256": "3f18aa39d7763d5a063549db869d98372253619cbdea7e62b2891cc9d55b9b73",
+          "bytes": 31934
+        },
+        {
+          "width": 640,
+          "height": 461,
+          "url": "/img/generated/2020-metal-mania-munich-0aeafdb3dae6112f-640w.webp",
+          "sha256": "58f788f3eb5906f315b0739b5503ea3607c0590df851e5c05e452fb14fe8294e",
+          "bytes": 50128
+        }
+      ]
+    },
+    "/img/flyers/2020-thrash-or-be-thrashed.jpg": {
+      "source": {
+        "path": "/img/flyers/2020-thrash-or-be-thrashed.jpg",
+        "width": 960,
+        "height": 502,
+        "sha256": "fd76ea02552df0f95dc867e9194be53972a48972814e61cb6b79aeb145555dbb",
+        "bytes": 73669,
+        "aspect_ratio": "480:251"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 84,
+          "url": "/img/generated/2020-thrash-or-be-thrashed-e5e69ad55d2934ff-160w.webp",
+          "sha256": "27d829e5a974e6f938b1d61a664026e7a4290cf8382b780cda41b7ff2c0c361f",
+          "bytes": 6264
+        },
+        {
+          "width": 320,
+          "height": 167,
+          "url": "/img/generated/2020-thrash-or-be-thrashed-e5e69ad55d2934ff-320w.webp",
+          "sha256": "97f779df6da2e426117d5aa5f759c0b29bd5d2aba2180573b0ab505577428e3c",
+          "bytes": 16792
+        },
+        {
+          "width": 480,
+          "height": 251,
+          "url": "/img/generated/2020-thrash-or-be-thrashed-e5e69ad55d2934ff-480w.webp",
+          "sha256": "a3d04284db38853db598ef4822ea1a7c9eda78da5806dc189129a7b415582980",
+          "bytes": 29564
+        },
+        {
+          "width": 640,
+          "height": 335,
+          "url": "/img/generated/2020-thrash-or-be-thrashed-e5e69ad55d2934ff-640w.webp",
+          "sha256": "0a2dd4406e777145cf8f99f0ba0362031b67babc49b840742d876276f7c16fc2",
+          "bytes": 42582
+        }
+      ]
+    },
+    "/img/flyers/SKYCONQUEROR_30_Years_Poster_highres-complete.png": {
+      "source": {
+        "path": "/img/flyers/SKYCONQUEROR_30_Years_Poster_highres-complete.png",
+        "width": 2000,
+        "height": 2842,
+        "sha256": "75506b012dcbe4810d16fe017bf1388f505a0baed76a8281529ceeb896e302f2",
+        "bytes": 6840775,
+        "aspect_ratio": "1000:1421"
+      },
+      "roles": [
+        "gig-flyer",
+        "photo"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 227,
+          "url": "/img/generated/SKYCONQUEROR_30_Years_Poster_highres-complete-7ede4472ed7243a0-160w.webp",
+          "sha256": "7393ada49d48a06b52cf4cf7d80de4d19435c0eaf1bba702a42ee973c0eb71b0",
+          "bytes": 15384
+        },
+        {
+          "width": 320,
+          "height": 455,
+          "url": "/img/generated/SKYCONQUEROR_30_Years_Poster_highres-complete-7ede4472ed7243a0-320w.webp",
+          "sha256": "f9caeb124c5829f5b85d206d4009784b78944d75748b262ad6eac710cb8e1717",
+          "bytes": 46910
+        },
+        {
+          "width": 480,
+          "height": 682,
+          "url": "/img/generated/SKYCONQUEROR_30_Years_Poster_highres-complete-7ede4472ed7243a0-480w.webp",
+          "sha256": "fb29cd065f74be1b35c96f23c7765a3cffba9a1d574c6bf9b163c46e857e892f",
+          "bytes": 87424
+        },
+        {
+          "width": 640,
+          "height": 909,
+          "url": "/img/generated/SKYCONQUEROR_30_Years_Poster_highres-complete-7ede4472ed7243a0-640w.webp",
+          "sha256": "ff592e0870ce48f9d25a956036bf15ec1c516161835bbe589a538fc8e67ffbca",
+          "bytes": 133632
+        },
+        {
+          "width": 960,
+          "height": 1364,
+          "url": "/img/generated/SKYCONQUEROR_30_Years_Poster_highres-complete-7ede4472ed7243a0-960w.webp",
+          "sha256": "9208e635ca8a50953e8b350b159dd5488e27afeb8628c3db7367b8796e306306",
+          "bytes": 231824
+        },
+        {
+          "width": 1280,
+          "height": 1819,
+          "url": "/img/generated/SKYCONQUEROR_30_Years_Poster_highres-complete-7ede4472ed7243a0-1280w.webp",
+          "sha256": "248d10554ca4c2336825aa9a2102ad80d60cfeaa81f13831791c7252771cb866",
+          "bytes": 324986
+        }
+      ]
+    },
+    "/img/flyers/back_in_town_2017.jpg": {
+      "source": {
+        "path": "/img/flyers/back_in_town_2017.jpg",
+        "width": 418,
+        "height": 591,
+        "sha256": "e31839fca804b522e76251a41a5642f6c51f636b7d424ae0c1a4a425b7405b76",
+        "bytes": 929031,
+        "aspect_ratio": "418:591"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 226,
+          "url": "/img/generated/back_in_town_2017-4febdfad9678596f-160w.webp",
+          "sha256": "69e513379bd4e39c97a979f6d4cfa5fde6441bfcf1b5c2ccadc67407becec5e6",
+          "bytes": 11672
+        },
+        {
+          "width": 320,
+          "height": 452,
+          "url": "/img/generated/back_in_town_2017-4febdfad9678596f-320w.webp",
+          "sha256": "e26289302aee356e71797695534e7cb9f9e93f7e6c1f246084577276f1492bf0",
+          "bytes": 30994
+        },
+        {
+          "width": 418,
+          "height": 591,
+          "url": "/img/generated/back_in_town_2017-4febdfad9678596f-418w.webp",
+          "sha256": "91d9e521676c8a3fef787d3ff4efa361e9bbd87cd21ec5829dd1a50e79c90901",
+          "bytes": 46082
+        }
+      ]
+    },
+    "/img/flyers/bergkamen_metalized_4_webflyer.jpg": {
+      "source": {
+        "path": "/img/flyers/bergkamen_metalized_4_webflyer.jpg",
+        "width": 2480,
+        "height": 3509,
+        "sha256": "c6b29f22640b5c1e6addef34e74c99c011b0597da5e74f0c649b814d0c4374bc",
+        "bytes": 3086838,
+        "aspect_ratio": "2480:3509"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 226,
+          "url": "/img/generated/bergkamen_metalized_4_webflyer-2cefbe75b0cd23bf-160w.webp",
+          "sha256": "b09d5ef942548708a45326591c67c77e6f93e181ddc4992f113621bec5f81011",
+          "bytes": 13284
+        },
+        {
+          "width": 320,
+          "height": 453,
+          "url": "/img/generated/bergkamen_metalized_4_webflyer-2cefbe75b0cd23bf-320w.webp",
+          "sha256": "baa46012013944bbec5feac0982dafcfbc5ad052e6ae472c04469b89c73641d0",
+          "bytes": 38890
+        },
+        {
+          "width": 480,
+          "height": 679,
+          "url": "/img/generated/bergkamen_metalized_4_webflyer-2cefbe75b0cd23bf-480w.webp",
+          "sha256": "3873019cd33fadf3ecd625ebb20fd2df463375aad0dfce178155ff66ffcff4a9",
+          "bytes": 69142
+        },
+        {
+          "width": 640,
+          "height": 906,
+          "url": "/img/generated/bergkamen_metalized_4_webflyer-2cefbe75b0cd23bf-640w.webp",
+          "sha256": "ea51af05fce8c2c938f2ee533a481c68556eee58955dc65139cd1f855cac2be9",
+          "bytes": 104406
+        }
+      ]
+    },
+    "/img/flyers/conquering_muenster.jpg": {
+      "source": {
+        "path": "/img/flyers/conquering_muenster.jpg",
+        "width": 800,
+        "height": 569,
+        "sha256": "ffca2d8947328a2326ae33df8744d9c586ebe40e173bc8cbff856a2640fd3548",
+        "bytes": 189350,
+        "aspect_ratio": "800:569"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 114,
+          "url": "/img/generated/conquering_muenster-40056240d1c0c934-160w.webp",
+          "sha256": "b3244b12b8c6cd3822b6f39c05e4918cb4880643a2c9b3d40891771f4ce7588f",
+          "bytes": 6622
+        },
+        {
+          "width": 320,
+          "height": 228,
+          "url": "/img/generated/conquering_muenster-40056240d1c0c934-320w.webp",
+          "sha256": "e40037377f266b98d9e3d4b1f8148ca132b3a7202b7f6eba42fa75e79cfcf99f",
+          "bytes": 23806
+        },
+        {
+          "width": 480,
+          "height": 341,
+          "url": "/img/generated/conquering_muenster-40056240d1c0c934-480w.webp",
+          "sha256": "3addd29222aadacdb8c8ef33f69fc7face9e3f572bfb3220f7b74dd3d9551f3a",
+          "bytes": 48434
+        },
+        {
+          "width": 640,
+          "height": 455,
+          "url": "/img/generated/conquering_muenster-40056240d1c0c934-640w.webp",
+          "sha256": "f9a3fdd0b0e3fb9a094725386c9d2d9a21769fed350b4264fe3d7b2ce6e90f0c",
+          "bytes": 78768
+        }
+      ]
+    },
+    "/img/flyers/conquering_the_outskirts.jpg": {
+      "source": {
+        "path": "/img/flyers/conquering_the_outskirts.jpg",
+        "width": 672,
+        "height": 960,
+        "sha256": "b555854ed0a0627980b119aee103b054e028aa3d757d5d44641dd485c6671c4a",
+        "bytes": 115624,
+        "aspect_ratio": "7:10"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 229,
+          "url": "/img/generated/conquering_the_outskirts-59f7c208398d6fed-160w.webp",
+          "sha256": "71e169b7040ff86460bd721f14615a287a1fc4e48ef1a48f7768463804876638",
+          "bytes": 13344
+        },
+        {
+          "width": 320,
+          "height": 457,
+          "url": "/img/generated/conquering_the_outskirts-59f7c208398d6fed-320w.webp",
+          "sha256": "10278917f285b19c9a857444cd01e192c011cf7b5f88589eb936596f07721f69",
+          "bytes": 40462
+        },
+        {
+          "width": 480,
+          "height": 686,
+          "url": "/img/generated/conquering_the_outskirts-59f7c208398d6fed-480w.webp",
+          "sha256": "a5bb4516b5e6cca739bbc3c13c80edc8ece877c2c1aa3cf4b3e81f7f2afe23e7",
+          "bytes": 71566
+        },
+        {
+          "width": 640,
+          "height": 914,
+          "url": "/img/generated/conquering_the_outskirts-59f7c208398d6fed-640w.webp",
+          "sha256": "ee6136537a14b3d3dc9d8d02d6bb8717d8a4cf76b46d31bb7d33b93b27c7632c",
+          "bytes": 105190
+        }
+      ]
+    },
+    "/img/flyers/german-swordbrothers-festival-9.jpg": {
+      "source": {
+        "path": "/img/flyers/german-swordbrothers-festival-9.jpg",
+        "width": 567,
+        "height": 791,
+        "sha256": "e6e8cd94992f5364720f2489cae31f8efbb7536cfb8d8f0028c9e7cf4a635f05",
+        "bytes": 203815,
+        "aspect_ratio": "81:113"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 223,
+          "url": "/img/generated/german-swordbrothers-festival-9-0aaaffbc93acae72-160w.webp",
+          "sha256": "28b0167e23e70b21906819328f530991e0be5172447bb2c9ab6c6c9854b91192",
+          "bytes": 13580
+        },
+        {
+          "width": 320,
+          "height": 446,
+          "url": "/img/generated/german-swordbrothers-festival-9-0aaaffbc93acae72-320w.webp",
+          "sha256": "868a312acf494ee697152c20586cabcf7cd3b97f91f6b930f419828894137ef8",
+          "bytes": 47760
+        },
+        {
+          "width": 480,
+          "height": 670,
+          "url": "/img/generated/german-swordbrothers-festival-9-0aaaffbc93acae72-480w.webp",
+          "sha256": "90184b9976ec341c4f7876182a98ca33abc6f2d4dd37023d46765db2b1fbbb99",
+          "bytes": 96192
+        },
+        {
+          "width": 567,
+          "height": 791,
+          "url": "/img/generated/german-swordbrothers-festival-9-0aaaffbc93acae72-567w.webp",
+          "sha256": "080559d6f31b8f14f1e2d94df44e5c6398d01c8ccb5bfadd1489409913eb0fc4",
+          "bytes": 127772
+        }
+      ]
+    },
+    "/img/flyers/metal_im_woid_2016.jpg": {
+      "source": {
+        "path": "/img/flyers/metal_im_woid_2016.jpg",
+        "width": 316,
+        "height": 442,
+        "sha256": "b816c93221995a8ac426b164925e7748c1ff881e4bb781f72b4cf89f6d8de76b",
+        "bytes": 67262,
+        "aspect_ratio": "158:221"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 224,
+          "url": "/img/generated/metal_im_woid_2016-e67c28cdd9579816-160w.webp",
+          "sha256": "44f89732d88fbbc2c7d6851129ad7a6a2f9c4f65a2f564d019e6cdfc43f1a45e",
+          "bytes": 13086
+        },
+        {
+          "width": 316,
+          "height": 442,
+          "url": "/img/generated/metal_im_woid_2016-e67c28cdd9579816-316w.webp",
+          "sha256": "03f33a87b5e3e21f2083cba605deb7e634c8f5d09f7b68f3997d7d228eb495e7",
+          "bytes": 40254
+        }
+      ]
+    },
+    "/img/flyers/metal_storm_over_muenster.jpg": {
+      "source": {
+        "path": "/img/flyers/metal_storm_over_muenster.jpg",
+        "width": 1460,
+        "height": 2048,
+        "sha256": "976e9a941938bdff04254190ff591165ff88ec54b76276676683729a1b47b5c0",
+        "bytes": 400388,
+        "aspect_ratio": "365:512"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 224,
+          "url": "/img/generated/metal_storm_over_muenster-25ebc3056d065489-160w.webp",
+          "sha256": "efd664801d97adbf74175d49aa4c1459bd6c2e785b9f133fac85009250ee321a",
+          "bytes": 13550
+        },
+        {
+          "width": 320,
+          "height": 449,
+          "url": "/img/generated/metal_storm_over_muenster-25ebc3056d065489-320w.webp",
+          "sha256": "34a58166caba0086a40d0d5bf5ff01e33a411bcb9601fc54f439580247d97ffe",
+          "bytes": 41410
+        },
+        {
+          "width": 480,
+          "height": 673,
+          "url": "/img/generated/metal_storm_over_muenster-25ebc3056d065489-480w.webp",
+          "sha256": "04c2c351affda60b5012d2c7ed096c3a67b45ac05f4cd0bc220da81c13d9b23b",
+          "bytes": 75086
+        },
+        {
+          "width": 640,
+          "height": 898,
+          "url": "/img/generated/metal_storm_over_muenster-25ebc3056d065489-640w.webp",
+          "sha256": "45e6002c5c861239b8e32ad1695a6f89e2f87e4c2e27711927f226011d0413ac",
+          "bytes": 113702
+        }
+      ]
+    },
+    "/img/flyers/muenster_metal_massaker_ii.jpg": {
+      "source": {
+        "path": "/img/flyers/muenster_metal_massaker_ii.jpg",
+        "width": 600,
+        "height": 849,
+        "sha256": "8147a30de39eab02c16688bb0e4a88d045e6a52f618f82ffaeefe7c86e337bda",
+        "bytes": 171633,
+        "aspect_ratio": "200:283"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 226,
+          "url": "/img/generated/muenster_metal_massaker_ii-aba9cadaba27bbcd-160w.webp",
+          "sha256": "454dda84adbb9c8afc60c303d56b3c5ac4f9c2f5111b0890c931c71ed0164517",
+          "bytes": 13268
+        },
+        {
+          "width": 320,
+          "height": 453,
+          "url": "/img/generated/muenster_metal_massaker_ii-aba9cadaba27bbcd-320w.webp",
+          "sha256": "6b65d5dd1d1f2410a66d08819cf22f326398cb39ccba6287c1ac4ec54fb83789",
+          "bytes": 46662
+        },
+        {
+          "width": 480,
+          "height": 679,
+          "url": "/img/generated/muenster_metal_massaker_ii-aba9cadaba27bbcd-480w.webp",
+          "sha256": "31e4ab25337d981342b36e5db0746d54126c1e6116de1a5a4cc12d2bdb0efd95",
+          "bytes": 91390
+        },
+        {
+          "width": 600,
+          "height": 849,
+          "url": "/img/generated/muenster_metal_massaker_ii-aba9cadaba27bbcd-600w.webp",
+          "sha256": "e58c3c8d40003c5948005f48664e55263e73901d6fcb79b4bb5bb63d39fa2e21",
+          "bytes": 130298
+        }
+      ]
+    },
+    "/img/flyers/nightfyre-release-gig-sputnikhalle-2019-05.jpg": {
+      "source": {
+        "path": "/img/flyers/nightfyre-release-gig-sputnikhalle-2019-05.jpg",
+        "width": 1452,
+        "height": 2048,
+        "sha256": "daac51dd5a284cbc7efb4d2fb8b30f21ec74ac06b05dc48dd5128430ec50ff29",
+        "bytes": 222495,
+        "aspect_ratio": "363:512"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 226,
+          "url": "/img/generated/nightfyre-release-gig-sputnikhalle-2019-05-89b1ee586099dab4-160w.webp",
+          "sha256": "89842deb366173444b767d65562d18c2086a7eaee0d153aa7f9040bb93ae4d4c",
+          "bytes": 8950
+        },
+        {
+          "width": 320,
+          "height": 451,
+          "url": "/img/generated/nightfyre-release-gig-sputnikhalle-2019-05-89b1ee586099dab4-320w.webp",
+          "sha256": "7f0ef6c562be245a3ae5f4657654cb1d3e0a8318f40435bb790a9f0ac2796862",
+          "bytes": 24470
+        },
+        {
+          "width": 480,
+          "height": 677,
+          "url": "/img/generated/nightfyre-release-gig-sputnikhalle-2019-05-89b1ee586099dab4-480w.webp",
+          "sha256": "6abbfd88b8bdc6a3ffda99bf32b8018b8af6d1aef37cbcfe42998720d3407e66",
+          "bytes": 40278
+        },
+        {
+          "width": 640,
+          "height": 903,
+          "url": "/img/generated/nightfyre-release-gig-sputnikhalle-2019-05-89b1ee586099dab4-640w.webp",
+          "sha256": "1fdadf6147b3c93a3cd295f113a853676300b4c1752e09616e1ab9db55ddddff",
+          "bytes": 56074
+        }
+      ]
+    },
+    "/img/flyers/nighttrain-massacre-4.jpeg": {
+      "source": {
+        "path": "/img/flyers/nighttrain-massacre-4.jpeg",
+        "width": 985,
+        "height": 1600,
+        "sha256": "b4546685ddbf2a102e407852f2660df88336ea5233c0dcc4e5fca2b076e2830a",
+        "bytes": 212246,
+        "aspect_ratio": "197:320"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 260,
+          "url": "/img/generated/nighttrain-massacre-4-7cbc8c7d003d78fe-160w.webp",
+          "sha256": "75a941cffb6f6b42552b4e3ca98327fa48ba9fc8d3b2631fa284512b6fe7f65f",
+          "bytes": 12950
+        },
+        {
+          "width": 320,
+          "height": 520,
+          "url": "/img/generated/nighttrain-massacre-4-7cbc8c7d003d78fe-320w.webp",
+          "sha256": "2aeea60bc3c82520cdae718afbd54e42460c5449c35588eb3813ce0f25efef9a",
+          "bytes": 35832
+        },
+        {
+          "width": 480,
+          "height": 780,
+          "url": "/img/generated/nighttrain-massacre-4-7cbc8c7d003d78fe-480w.webp",
+          "sha256": "d69cee641e92a0860ca331a388b77c09d533d6d8781a6e25e75d88a33ca46b1d",
+          "bytes": 60982
+        },
+        {
+          "width": 640,
+          "height": 1040,
+          "url": "/img/generated/nighttrain-massacre-4-7cbc8c7d003d78fe-640w.webp",
+          "sha256": "1620347e61b772a0aeb26233928d47edf6ee3ac22cc16911ddd102fe036db472",
+          "bytes": 85900
+        }
+      ]
+    },
+    "/img/flyers/nocturnal-frost-vol-1.png": {
+      "source": {
+        "path": "/img/flyers/nocturnal-frost-vol-1.png",
+        "width": 1471,
+        "height": 1961,
+        "sha256": "aad5d375f2d6db4f195ae5e571c917ccea78d8de73a640418915b2e4a78d5b7e",
+        "bytes": 5241838,
+        "aspect_ratio": "1471:1961"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 213,
+          "url": "/img/generated/nocturnal-frost-vol-1-104a7cb7772415a4-160w.webp",
+          "sha256": "41f5b1f21d4614ea51681dd86a2085925d5a45a7df9b5fba6533f6dcbda094c7",
+          "bytes": 12852
+        },
+        {
+          "width": 320,
+          "height": 427,
+          "url": "/img/generated/nocturnal-frost-vol-1-104a7cb7772415a4-320w.webp",
+          "sha256": "326154d4cd492b7bb69bc7f75d331fec49bdb3ac3bb2998813133a9ec3063278",
+          "bytes": 42874
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/img/generated/nocturnal-frost-vol-1-104a7cb7772415a4-480w.webp",
+          "sha256": "3cafab37c9c07174552c1a594f30fdcf5bc91738c16462726a647b96b51c5eee",
+          "bytes": 85676
+        },
+        {
+          "width": 640,
+          "height": 853,
+          "url": "/img/generated/nocturnal-frost-vol-1-104a7cb7772415a4-640w.webp",
+          "sha256": "87b57ec223bb2914ed2526ca62820b845420c84109671f75624adb116232c81e",
+          "bytes": 139878
+        }
+      ]
+    },
+    "/img/flyers/spirit_of_metal_vii.jpg": {
+      "source": {
+        "path": "/img/flyers/spirit_of_metal_vii.jpg",
+        "width": 960,
+        "height": 502,
+        "sha256": "3480e85686dc5b552b5d235140c8afbd4c1c6dac1bb69d2eaf362e39918f2eec",
+        "bytes": 62349,
+        "aspect_ratio": "480:251"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 84,
+          "url": "/img/generated/spirit_of_metal_vii-0be41df3cd403dd8-160w.webp",
+          "sha256": "1dd8d28f2079135131b319f92aba07103fd07b192cdccff14a5608f24065ae1d",
+          "bytes": 2918
+        },
+        {
+          "width": 320,
+          "height": 167,
+          "url": "/img/generated/spirit_of_metal_vii-0be41df3cd403dd8-320w.webp",
+          "sha256": "aff923636e8c4faabc44bbfcfd9e62a72616d669a1a9e093dc9d71f19ac4e2b6",
+          "bytes": 8714
+        },
+        {
+          "width": 480,
+          "height": 251,
+          "url": "/img/generated/spirit_of_metal_vii-0be41df3cd403dd8-480w.webp",
+          "sha256": "b50aeb3a3e4c590e439cb8e4901659de7d3b236b815eef17401ddce3c354751b",
+          "bytes": 17452
+        },
+        {
+          "width": 640,
+          "height": 335,
+          "url": "/img/generated/spirit_of_metal_vii-0be41df3cd403dd8-640w.webp",
+          "sha256": "6f2499f452e53f1062b6d8218f4060321fd8aa42af06153f2589e79e5f75739a",
+          "bytes": 27076
+        }
+      ]
+    },
+    "/img/flyers/tellerrock-2017.jpg": {
+      "source": {
+        "path": "/img/flyers/tellerrock-2017.jpg",
+        "width": 1231,
+        "height": 1600,
+        "sha256": "90535292b9c0cff8cde9120d66c6e030472335e4757afb0f617dbea00f5de2e0",
+        "bytes": 432905,
+        "aspect_ratio": "1231:1600"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 208,
+          "url": "/img/generated/tellerrock-2017-77a7c88f7f9109fd-160w.webp",
+          "sha256": "e6c5bc6e96904f1c809c1549b584f02c8c6fe560973577cbcfae69f8fbfff52e",
+          "bytes": 11152
+        },
+        {
+          "width": 320,
+          "height": 416,
+          "url": "/img/generated/tellerrock-2017-77a7c88f7f9109fd-320w.webp",
+          "sha256": "63b00b60a03cfdefb7af4034fb03f7b5a5d85359a62d976762082fa421ed6648",
+          "bytes": 35756
+        },
+        {
+          "width": 480,
+          "height": 624,
+          "url": "/img/generated/tellerrock-2017-77a7c88f7f9109fd-480w.webp",
+          "sha256": "54de8ab400a355c3dedb224d54bd5899c448600e5dd2cafc1710bd56daf6ec3b",
+          "bytes": 73114
+        },
+        {
+          "width": 640,
+          "height": 832,
+          "url": "/img/generated/tellerrock-2017-77a7c88f7f9109fd-640w.webp",
+          "sha256": "59073374fb8d614866b1277365c3e7eee23eeec6cdd0661f7baa9d54b31a99fc",
+          "bytes": 121496
+        }
+      ]
+    },
+    "/img/flyers/tellerrock-2023.jpg": {
+      "source": {
+        "path": "/img/flyers/tellerrock-2023.jpg",
+        "width": 789,
+        "height": 1024,
+        "sha256": "9ea9f8a2f9ffed3332f26f376c18a06e42183f4ef2c116bc82c2929e927d9c22",
+        "bytes": 187757,
+        "aspect_ratio": "789:1024"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 208,
+          "url": "/img/generated/tellerrock-2023-ad3dbfe7b44f8cd5-160w.webp",
+          "sha256": "e0a2aaf88493cf956fd6e8684422f80082b4a143ce3cc372190a65f17a08fea1",
+          "bytes": 12294
+        },
+        {
+          "width": 320,
+          "height": 415,
+          "url": "/img/generated/tellerrock-2023-ad3dbfe7b44f8cd5-320w.webp",
+          "sha256": "395a39021bbfc705f4d1cbc6cf8344be9b8be7378763ec9a3e13363dcdf34485",
+          "bytes": 44344
+        },
+        {
+          "width": 480,
+          "height": 623,
+          "url": "/img/generated/tellerrock-2023-ad3dbfe7b44f8cd5-480w.webp",
+          "sha256": "23b449e0404016c01ed6f8a18926a3b7856226169278628b4395d80c3736ef9d",
+          "bytes": 90066
+        },
+        {
+          "width": 640,
+          "height": 831,
+          "url": "/img/generated/tellerrock-2023-ad3dbfe7b44f8cd5-640w.webp",
+          "sha256": "08462fbb8c9f6d7919c74ed3c76587f8c5e92e9339d24c1ed5e00f6de0ab8dc7",
+          "bytes": 143448
+        }
+      ]
+    },
+    "/img/flyers/tellerrock-flyer-2018.jpg": {
+      "source": {
+        "path": "/img/flyers/tellerrock-flyer-2018.jpg",
+        "width": 591,
+        "height": 768,
+        "sha256": "1f4bf77a559a9c9436bec7ea7ae6ad2546b4acd745468735bce49300bda1881b",
+        "bytes": 94657,
+        "aspect_ratio": "197:256"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 208,
+          "url": "/img/generated/tellerrock-flyer-2018-e5b19bc272d60ab2-160w.webp",
+          "sha256": "03d3399d9c2afa8de5b5e680e2191a82f81c9950ec7dacc5b468bb6e094aa79e",
+          "bytes": 10390
+        },
+        {
+          "width": 320,
+          "height": 416,
+          "url": "/img/generated/tellerrock-flyer-2018-e5b19bc272d60ab2-320w.webp",
+          "sha256": "68f415a08fbd054bf56fbc1a9f92b831e14cb35fa7922273d7fa03e89af5299c",
+          "bytes": 30676
+        },
+        {
+          "width": 480,
+          "height": 624,
+          "url": "/img/generated/tellerrock-flyer-2018-e5b19bc272d60ab2-480w.webp",
+          "sha256": "2016c3eca8f5075dab0ed144d601628c6b0bcf6b4d9e260b85f4205e91d2685d",
+          "bytes": 59964
+        },
+        {
+          "width": 591,
+          "height": 768,
+          "url": "/img/generated/tellerrock-flyer-2018-e5b19bc272d60ab2-591w.webp",
+          "sha256": "2e682a2962ebec6bbd283bd961c2aef94f478140bc44fd8daf6836eb84dd03e4",
+          "bytes": 85828
+        }
+      ]
+    },
+    "/img/flyers/unholy_night_II.jpg": {
+      "source": {
+        "path": "/img/flyers/unholy_night_II.jpg",
+        "width": 877,
+        "height": 941,
+        "sha256": "d70dd9ff26bb4de84d7a2acfb7a06c4003ef67b569fcfaf90df644479b4727d6",
+        "bytes": 136721,
+        "aspect_ratio": "877:941"
+      },
+      "roles": [
+        "gig-flyer"
+      ],
+      "recipe_version": 1,
+      "variants": [
+        {
+          "width": 160,
+          "height": 172,
+          "url": "/img/generated/unholy_night_II-0dfea803604a9366-160w.webp",
+          "sha256": "497b9740b95ce01abc6a72bf6ecd14b4d4849d7460a9887c647fee39ecb8d40a",
+          "bytes": 10024
+        },
+        {
+          "width": 320,
+          "height": 343,
+          "url": "/img/generated/unholy_night_II-0dfea803604a9366-320w.webp",
+          "sha256": "e9adc1476bca795bc9e46057a21e73115d15548c47021922e1e424a86bd4121d",
+          "bytes": 26102
+        },
+        {
+          "width": 480,
+          "height": 515,
+          "url": "/img/generated/unholy_night_II-0dfea803604a9366-480w.webp",
+          "sha256": "e676aeb040d813a03297d7d526be3e11c55d3ef26e19227c508265ce3e428bd4",
+          "bytes": 44126
+        },
+        {
+          "width": 640,
+          "height": 687,
+          "url": "/img/generated/unholy_night_II-0dfea803604a9366-640w.webp",
+          "sha256": "d48edefba4feb620d12ec93535589c88c0085af1b613709310e96da302427752",
+          "bytes": 62100
+        }
+      ]
+    }
+  }
+}
